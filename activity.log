@@ -6811,3 +6811,4 @@
 2025-07-02 02:48:36 better error handling
 2025-07-18 19:08:45 cleanup dependencies
 2025-05-28 13:49:45 fix typo in docs
+2025-01-29 23:45:30 remove legacy code
