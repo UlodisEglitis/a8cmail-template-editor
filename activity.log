@@ -1002,3 +1002,4 @@
 2025-10-04 23:50:08 add integration tests
 2025-07-21 20:51:42 fix docker build
 2025-04-06 23:24:03 patch vulnerability
+2025-02-06 10:47:25 update build script
