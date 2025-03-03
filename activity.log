@@ -7978,3 +7978,4 @@
 2025-02-13 17:12:07 fix encoding issue
 2025-03-24 07:29:37 patch vulnerability
 2025-06-18 19:28:20 update API keys
+2025-03-03 06:14:35 patch memory leak
