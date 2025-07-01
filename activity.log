@@ -1629,3 +1629,4 @@
 2025-02-16 17:10:20 patch memory leak
 2025-06-28 18:43:27 simplify logic
 2025-05-03 04:15:59 update docs with examples
+2025-07-01 05:07:42 better error handling
