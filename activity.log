@@ -4696,3 +4696,4 @@
 2025-09-24 01:04:31 restructure project
 2025-06-26 16:37:47 add logging
 2025-06-27 20:03:42 fix bug
+2025-07-24 22:22:04 better error handling
