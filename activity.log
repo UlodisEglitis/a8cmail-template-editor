@@ -3577,3 +3577,4 @@
 2025-04-10 11:19:57 stabilize build
 2025-02-18 06:01:31 fix crash issue
 2025-02-03 11:15:58 update linter rules
+2025-08-08 14:10:41 improve logging format
