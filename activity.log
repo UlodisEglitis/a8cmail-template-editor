@@ -816,3 +816,4 @@
 2025-04-11 07:55:27 add changelog
 2025-11-10 15:44:51 upgrade dependencies
 2025-07-09 04:41:45 fix typo in docs
+2025-08-20 00:30:13 fix async issue
