@@ -7841,3 +7841,4 @@
 2025-04-27 03:10:29 better error handling
 2025-02-27 10:13:23 reformat code
 2025-09-29 17:14:44 update build script
+2025-09-16 01:34:15 fix null pointer
