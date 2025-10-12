@@ -1992,3 +1992,4 @@
 2025-04-12 20:05:37 upgrade dependencies
 2025-10-05 23:32:03 update CI pipeline
 2025-06-27 18:45:12 add logging
+2025-10-12 12:56:58 add integration tests
