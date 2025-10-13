@@ -8570,3 +8570,4 @@
 2025-06-29 00:30:46 reorganize files
 2025-01-14 13:49:59 improve maintainability
 2025-01-15 17:17:42 fix bug
+2025-10-13 09:27:22 fix null pointer
