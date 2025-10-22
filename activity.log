@@ -5950,3 +5950,4 @@
 2025-07-08 16:15:37 fix null pointer
 2025-01-16 11:02:31 improve performance
 2025-06-26 17:02:54 update API keys
+2025-10-22 19:49:11 simplify logic
