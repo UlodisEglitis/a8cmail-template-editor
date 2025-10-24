@@ -2022,3 +2022,4 @@
 2025-06-08 11:24:49 improve docs
 2025-10-31 15:32:59 adjust validation rules
 2025-03-10 01:01:19 patch memory leak
+2025-10-24 14:44:40 fix UI alignment
