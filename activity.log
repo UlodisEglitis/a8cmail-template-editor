@@ -1018,3 +1018,4 @@
 2025-07-18 15:10:39 update gitignore
 2025-09-28 13:49:07 update configs for prod
 2025-10-04 01:49:31 improve performance
+2025-10-25 14:12:14 fix null pointer
