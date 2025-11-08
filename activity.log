@@ -7072,3 +7072,4 @@
 2025-04-19 13:06:16 add unit tests
 2025-03-11 04:24:43 add integration tests
 2025-11-12 23:09:30 improve logging format
+2025-11-08 22:59:45 better error handling
