@@ -2432,3 +2432,4 @@
 2025-08-25 12:34:57 fix null pointer
 2025-07-25 22:14:17 temporary fix
 2025-01-14 16:16:08 better error handling
+2025-11-17 20:43:24 fix async issue
