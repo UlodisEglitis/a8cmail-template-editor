@@ -9028,3 +9028,4 @@
 2025-07-30 15:20:13 add example file
 2025-08-07 00:13:22 fix CI errors
 2025-02-08 18:50:33 update schema migration
+2025-12-20 20:42:18 simplify logic
